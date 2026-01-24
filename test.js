@@ -1906,17 +1906,17 @@ var f7 = 5;
             let b = a[0],
                 c = this;
             switch (b) {
-                case "op":
+                case "f7":
                     2 == a.length
                         ? ((a = R.parseInt(a[1])),
                           null != a && 0 <= a && 100 >= a
                               ? (f7 = a,
-                                this.da("Op set to " + a + "%"))
+                                this.da("F7 değerini " + a + "% yaptım"))
                               : this.da(
-                                    "Op must be a value between 0% and 100%",
+                                    "F7 değeri 0% ile 100% arasında olmalıdır",
                                 ))
                         : this.da(
-                              "Op requires a percent value.",
+                              "F7 değeri bir yüzde değeri olmalıdır.",
                           );
                     break;
                 case "a":
