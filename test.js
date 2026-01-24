@@ -1,6 +1,6 @@
 const VERSION = "0.1.4";
 
-var op = 5;
+var f7 = 5;
 
 // 8a626f82
 "use strict";
@@ -1910,7 +1910,7 @@ var op = 5;
                     2 == a.length
                         ? ((a = R.parseInt(a[1])),
                           null != a && 0 <= a && 100 >= a
-                              ? (op = a,
+                              ? (f7 = a,
                                 this.da("Op set to " + a + "%"))
                               : this.da(
                                     "Op must be a value between 0% and 100%",
@@ -9224,7 +9224,7 @@ var op = 5;
                 window.performance.now() - this.Xm > this.On &&
                 this.Mi();
             this.ed =
-                (window.performance.now() * this.Ec + this.dj.lh() - this.Y) * ((100 - op) * 0.01);
+                (window.performance.now() * this.Ec + this.dj.lh() - this.Y) * ((100 - f7) * 0.01);
             this.fk();
         }
         hg() {
@@ -11967,7 +11967,7 @@ var op = 5;
     db.O =
         "<div class='chatbox-view'><div class='chatbox-view-contents'><div data-hook='drag' class='drag'></div><div data-hook='log' class='log subtle-thin-scrollbar'><div data-hook='log-contents' class='log-contents'><p>Controls:<br/>Move: WASD or Arrows<br/>Kick: X, Space, Ctrl, Shift, Numpad 0<br/>View: Numbers 1 to 4</p></div></div><div class='autocompletebox' data-hook='autocompletebox'></div><div class='input'><input data-hook='input' type='text' /></div></div></div>";
     pb.O =
-        `<div class='choose-nickname-view'><img src=\"images/haxball.png\" /><div class='dialog'><h1>Choose nickname</h1><div class='label-input'><label>Nick:</label><input data-hook='input' type='text' /></div><button data-hook='ok'>Ok</button></div></div>`;
+        `<div class='choose-nickname-view'><img src=\"https://i.imgur.com/Ra6I1Tg.png\" /><div class='dialog'><h1>Choose nickname</h1><div class='label-input'><label>Nick:</label><input data-hook='input' type='text' /></div><button data-hook='ok'>Ok</button></div></div>`;
     tb.O =
         "<div class='connecting-view'><div class='dialog'><h1>Connecting</h1><div class='connecting-view-log' data-hook='log'></div><button data-hook='cancel'>Cancel</button></div></div>";
     rb.O =
